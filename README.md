@@ -9,9 +9,25 @@ Confidence score
 
 Bar chart & pie chart visualizations
 
+Batch CSV prediction with downloadable results
+
 Trained ML model using TF-IDF + Logistic Regression
 
 Clean and easy Streamlit interface
+
+Batch CSV Prediction
+
+Upload a CSV file up to 2 MB and 5,000 rows with one of these text columns:
+
+- text
+- tweet
+- tweet_text
+- full_text
+- content
+- body
+
+The app appends a predicted_sentiment column and lets you download the
+annotated CSV.
 
 How to Run
 
